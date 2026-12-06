@@ -2,7 +2,7 @@
 
 A short arcade run themed on shielded transfers. Move your caravan between three lanes, collect silk, and stay out of the checkpoint beams.
 
-**Play it live:** https://blackcapeth.github.io/zilkroad/
+**Play it live:** https://blackcapweb.github.io/zilkroad/
 
 ## How to play
 
